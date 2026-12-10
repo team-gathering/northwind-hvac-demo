@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northwind HVAC — Fast, Honest Heating & Cooling</title>
+<meta name="description" content="Northwind HVAC: same-day heating and cooling repair, installation and maintenance. Upfront pricing, certified technicians.">
+<style>
+:root{--navy:#0f2740;--teal:#0e9aa7;--light:#f6f9fb;--ink:#1c2b36}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:18px 6vw;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+header .logo{font-size:1.25rem;font-weight:700;color:#fff}
+header .logo span{color:var(--teal)}
+nav a{color:#cfe3ee;text-decoration:none;margin-left:22px;font-size:.95rem}
+nav a:hover{color:#fff}
+.hero{background:linear-gradient(135deg,var(--navy) 55%,var(--teal));color:#fff;padding:84px 6vw 72px}
+.hero h1{color:#fff;font-size:2.4rem;max-width:640px;line-height:1.2}
+.hero p{margin:18px 0 28px;max-width:520px;color:#d9e8f0;font-size:1.05rem}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:14px 30px;border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{background:#0b7f8a}
+section{padding:64px 6vw}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:34px}
+.card{background:#fff;border:1px solid #e2ebf1;border-radius:10px;padding:26px;box-shadow:0 2px 8px rgba(15,39,64,.05)}
+.card h3{color:var(--navy);margin-bottom:10px}
+.card p{font-size:.95rem;color:#4a5f6d}
+.strip{background:var(--light);text-align:center}
+.strip h2{color:var(--navy)}
+.stats{display:flex;flex-wrap:wrap;gap:40px;justify-content:center;margin-top:30px}
+.stat b{display:block;font-size:1.9rem;color:var(--teal)}
+form{max-width:520px;margin:30px auto 0;background:#fff;padding:30px;border-radius:10px;border:1px solid #e2ebf1;text-align:left}
+form label{display:block;font-size:.88rem;font-weight:600;margin:14px 0 6px;color:var(--navy)}
+form input,form textarea{width:100%;padding:11px;border:1px solid #c8d6df;border-radius:6px;font-size:.95rem}
+form button{margin-top:20px;width:100%;border:0;cursor:pointer;font-size:1rem}
+footer{background:var(--navy);color:#9fb8c8;text-align:center;padding:26px;font-size:.85rem}
+@media(max-width:640px){nav{display:none}.hero h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Northwind<span>HVAC</span></div>
+  <nav><a href="#services">Services</a><a href="#why">Why Us</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="hero">
+  <h1>Same-day heating &amp; cooling repair, done right the first time.</h1>
+  <p>Certified technicians, upfront flat pricing, and a 12-month workmanship guarantee on every job.</p>
+  <a class="btn" href="#contact">Get a Free Quote</a>
+</div>
+<section id="services">
+  <h2>Services</h2>
+  <div class="cards">
+    <div class="card"><h3>AC Repair</h3><p>Fast diagnostics and same-day fixes for all major brands. Most repairs completed in one visit.</p></div>
+    <div class="card"><h3>Heating Install</h3><p>High-efficiency furnace and heat-pump installs sized correctly for your home, with financing options.</p></div>
+    <div class="card"><h3>Maintenance Plans</h3><p>Seasonal tune-ups that cut energy bills up to 20% and extend equipment life. From $19/month.</p></div>
+  </div>
+</section>
+<section class="strip" id="why">
+  <h2>Why homeowners call us first</h2>
+  <div class="stats">
+    <div class="stat"><b>4.9&#9733;</b>480+ local reviews</div>
+    <div class="stat"><b>12 yr</b>average tech experience</div>
+    <div class="stat"><b>90 min</b>average response time</div>
+  </div>
+</section>
+<section class="strip" id="contact">
+  <h2>Get your free quote</h2>
+  <form action="https://formsubmit.co/justscene.studio.hub@proton.me" method="POST">
+    <input type="hidden" name="_subject" value="New quote request — Northwind HVAC demo">
+    <input type="hidden" name="_captcha" value="false">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" required placeholder="Your name">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required placeholder="you@example.com">
+    <label for="msg">What do you need?</label>
+    <textarea id="msg" name="message" rows="4" required placeholder="Tell us about your system or problem"></textarea>
+    <button class="btn" type="submit">Send Request</button>
+  </form>
+</section>
+<footer>&copy; 2026 Northwind HVAC — demo one-page site. Built with plain HTML/CSS, loads in under a second.</footer>
+</body>
+</html>
